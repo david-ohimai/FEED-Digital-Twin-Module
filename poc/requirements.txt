@@ -1,0 +1,2 @@
+# No RTX / no Omniverse needed — pure USD on a laptop.
+usd-core>=24.0

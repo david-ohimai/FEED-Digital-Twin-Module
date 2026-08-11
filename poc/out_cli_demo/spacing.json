@@ -1,0 +1,31 @@
+{
+  "project_out": "C:\\Users\\David\\research\\feed-digital-twin\\poc\\out_cli_demo",
+  "issueCount": 1,
+  "issues": [
+    {
+      "issueId": "spacing_00001",
+      "type": "spacing",
+      "severity": "hard",
+      "dbIds": [
+        "eqp-8002",
+        "eqp-8003"
+      ],
+      "tags": [
+        "P-8001",
+        "P-8002"
+      ],
+      "primPaths": [
+        "/Plant/Area_80/Unit_8002/P_8001",
+        "/Plant/Area_80/Unit_8002/P_8002"
+      ],
+      "detail": {
+        "classes": [
+          "Pump",
+          "Pump"
+        ],
+        "gap_m": 0.3,
+        "required_m": 1.0
+      }
+    }
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "project": "DEMO-FEED-MESH",
+  "revision": "A",
+  "upAxis": "Z",
+  "metersPerUnit": 1.0,
+  "_note": "Demonstrates (1) OBB precision removing an AABB false positive on a rotated member, and (2) the DEXPI connection whitelist. See demo_meshclash.py.",
+  "objects": [
+    { "dbId": "str-A",   "tag": "BR-A",     "class": "StructuralMember", "area": "30", "unit": "3001", "center": [0.0, 0.0, 0.0],  "size": [5.0, 0.4, 0.4], "rotationDeg": [0, 0, 45] },
+    { "dbId": "str-B",   "tag": "BR-B",     "class": "StructuralMember", "area": "30", "unit": "3001", "center": [1.4, -1.4, 0.0], "size": [0.6, 0.6, 0.6] },
+
+    { "dbId": "eqp-9001","tag": "V-9001",   "class": "PressureVessel",   "area": "30", "unit": "3001", "center": [20.0, 0.0, 2.5], "size": [2.0, 2.0, 5.0] },
+    { "dbId": "lin-9001N","tag": "9001-N1", "class": "Line",             "area": "30", "unit": "3001", "center": [21.45, 0.0, 1.5],"size": [1.1, 0.2, 0.2] },
+    { "dbId": "lin-9044","tag": "9001-044", "class": "Line",             "area": "30", "unit": "3001", "center": [20.0, 0.0, 3.5], "size": [3.0, 0.3, 0.3] }
+  ],
+  "_connections_note": "Both lines are nominally connected to vessel V-9001. 9001-N1 just reaches the nozzle (~0.1 m penetration -> suppressed). 9001-044 is routed clean through the vessel body (deep penetration -> still flagged despite being connected).",
+  "connections": [
+    ["lin-9001N", "eqp-9001"],
+    ["lin-9044", "eqp-9001"]
+  ]
+}

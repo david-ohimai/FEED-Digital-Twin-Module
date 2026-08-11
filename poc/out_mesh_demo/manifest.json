@@ -1,0 +1,50 @@
+{
+  "revision": "A",
+  "objects": [
+    {
+      "dbId": "str-A",
+      "tag": "BR-A",
+      "primPath": "/Plant/Area_30/Unit_3001/BR_A",
+      "class": "StructuralMember",
+      "area": "30"
+    },
+    {
+      "dbId": "str-B",
+      "tag": "BR-B",
+      "primPath": "/Plant/Area_30/Unit_3001/BR_B",
+      "class": "StructuralMember",
+      "area": "30"
+    },
+    {
+      "dbId": "eqp-9001",
+      "tag": "V-9001",
+      "primPath": "/Plant/Area_30/Unit_3001/V_9001",
+      "class": "PressureVessel",
+      "area": "30"
+    },
+    {
+      "dbId": "lin-9001N",
+      "tag": "9001-N1",
+      "primPath": "/Plant/Area_30/Unit_3001/_9001_N1",
+      "class": "Line",
+      "area": "30"
+    },
+    {
+      "dbId": "lin-9044",
+      "tag": "9001-044",
+      "primPath": "/Plant/Area_30/Unit_3001/_9001_044",
+      "class": "Line",
+      "area": "30"
+    }
+  ],
+  "connections": [
+    [
+      "lin-9001N",
+      "eqp-9001"
+    ],
+    [
+      "lin-9044",
+      "eqp-9001"
+    ]
+  ]
+}

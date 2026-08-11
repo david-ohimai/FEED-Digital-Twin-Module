@@ -1,0 +1,56 @@
+{
+  "project_out": "C:\\Users\\David\\research\\feed-digital-twin\\poc\\out_spacing_demo",
+  "issueCount": 2,
+  "issues": [
+    {
+      "issueId": "spacing_00001",
+      "type": "spacing",
+      "severity": "hard",
+      "dbIds": [
+        "eqp-5001",
+        "eqp-5002"
+      ],
+      "tags": [
+        "P-5001",
+        "P-5002"
+      ],
+      "primPaths": [
+        "/Plant/Area_50/Unit_5001/P_5001",
+        "/Plant/Area_50/Unit_5001/P_5002"
+      ],
+      "detail": {
+        "classes": [
+          "Pump",
+          "Pump"
+        ],
+        "gap_m": 0.3,
+        "required_m": 1.0
+      }
+    },
+    {
+      "issueId": "spacing_00002",
+      "type": "spacing",
+      "severity": "hard",
+      "dbIds": [
+        "eqp-5020",
+        "eqp-5021"
+      ],
+      "tags": [
+        "V-5020",
+        "V-5021"
+      ],
+      "primPaths": [
+        "/Plant/Area_50/Unit_5020/V_5020",
+        "/Plant/Area_50/Unit_5020/V_5021"
+      ],
+      "detail": {
+        "classes": [
+          "PressureVessel",
+          "PressureVessel"
+        ],
+        "gap_m": 0.5,
+        "required_m": 2.0
+      }
+    }
+  ]
+}

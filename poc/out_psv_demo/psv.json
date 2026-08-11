@@ -1,0 +1,87 @@
+{
+  "project_out": "C:\\Users\\David\\research\\feed-digital-twin\\poc\\out_psv_demo",
+  "issueCount": 3,
+  "issues": [
+    {
+      "issueId": "psv_00001",
+      "type": "psv_routing",
+      "subtype": "discharge_on_personnel",
+      "severity": "hard",
+      "dbIds": [
+        "psv-9200",
+        "man-9200"
+      ],
+      "tags": [
+        "PSV-9200",
+        "OPS-9200"
+      ],
+      "primPaths": [
+        "/Plant/Area_91/Unit_9200/PSV_9200",
+        "/Plant/Area_91/Unit_9200/OPS_9200"
+      ],
+      "detail": {
+        "dischargeDir": [
+          1.0,
+          0.0,
+          0.0
+        ],
+        "distance_m": 5.1,
+        "hitClass": "ManningPoint"
+      }
+    },
+    {
+      "issueId": "psv_00002",
+      "type": "psv_routing",
+      "subtype": "discharge_on_equipment",
+      "severity": "soft",
+      "dbIds": [
+        "psv-9300",
+        "eqp-9300"
+      ],
+      "tags": [
+        "PSV-9300",
+        "E-9300"
+      ],
+      "primPaths": [
+        "/Plant/Area_91/Unit_9300/PSV_9300",
+        "/Plant/Area_91/Unit_9300/E_9300"
+      ],
+      "detail": {
+        "dischargeDir": [
+          1.0,
+          0.0,
+          0.0
+        ],
+        "distance_m": 4.4,
+        "hitClass": "HeatExchanger"
+      }
+    },
+    {
+      "issueId": "psv_00003",
+      "type": "psv_routing",
+      "subtype": "discharge_into_intake",
+      "severity": "hard",
+      "dbIds": [
+        "psv-9400",
+        "air-9400"
+      ],
+      "tags": [
+        "PSV-9400",
+        "AI-9400"
+      ],
+      "primPaths": [
+        "/Plant/Area_91/Unit_9400/PSV_9400",
+        "/Plant/Area_91/Unit_9400/AI_9400"
+      ],
+      "detail": {
+        "dischargeDir": [
+          1.0,
+          0.0,
+          0.0
+        ],
+        "distance_m": 4.9,
+        "hitClass": "AirIntake"
+      }
+    }
+  ]
+}

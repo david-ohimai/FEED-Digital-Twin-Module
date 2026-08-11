@@ -1,0 +1,50 @@
+{
+  "project_out": "C:\\Users\\David\\research\\feed-digital-twin\\poc\\out_maint_demo",
+  "issueCount": 2,
+  "issues": [
+    {
+      "issueId": "maint_00001",
+      "type": "maintainability",
+      "subtype": "pull_envelope_obstructed",
+      "severity": "hard",
+      "dbIds": [
+        "eqp-6002"
+      ],
+      "tags": [
+        "E-6002"
+      ],
+      "primPaths": [
+        "/Plant/Area_60/Unit_6001/E_6002"
+      ],
+      "detail": {
+        "envelopeCenter": [
+          13.5,
+          0.0,
+          1.5
+        ],
+        "obstructedBy": [
+          "V-6002"
+        ]
+      }
+    },
+    {
+      "issueId": "maint_00002",
+      "type": "maintainability",
+      "subtype": "insufficient_access",
+      "severity": "soft",
+      "dbIds": [
+        "eqp-6003"
+      ],
+      "tags": [
+        "P-6003"
+      ],
+      "primPaths": [
+        "/Plant/Area_60/Unit_6003/P_6003"
+      ],
+      "detail": {
+        "nearestAccess_m": 8.28,
+        "maxReach_m": 1.0
+      }
+    }
+  ]
+}

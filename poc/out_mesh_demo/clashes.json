@@ -1,0 +1,37 @@
+{
+  "project_out": "C:\\Users\\David\\research\\feed-digital-twin\\poc\\out_mesh_demo",
+  "issueCount": 1,
+  "issues": [
+    {
+      "issueId": "clash_00001",
+      "type": "clash",
+      "severity": "hard",
+      "dbIds": [
+        "eqp-9001",
+        "lin-9044"
+      ],
+      "tags": [
+        "V-9001",
+        "9001-044"
+      ],
+      "primPaths": [
+        "/Plant/Area_30/Unit_3001/V_9001",
+        "/Plant/Area_30/Unit_3001/_9001_044"
+      ],
+      "revision": "A",
+      "location": [
+        20.0,
+        0.0,
+        3.5
+      ],
+      "detail": {
+        "method": "OBB-SAT",
+        "penetration": 1.15,
+        "connected": true
+      },
+      "note": "connected items but penetration 1.15 m exceeds nozzle tolerance 0.15 m \u2014 likely routing error"
+    }
+  ],
+  "aabbFalsePositivesRemoved": 1,
+  "connectionsSuppressed": 1
+}

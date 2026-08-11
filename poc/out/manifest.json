@@ -1,0 +1,48 @@
+{
+  "revision": "A",
+  "objects": [
+    {
+      "dbId": "eqp-0001",
+      "tag": "V-1201",
+      "primPath": "/Plant/Area_12/Unit_1201/V_1201",
+      "class": "PressureVessel",
+      "area": "12"
+    },
+    {
+      "dbId": "eqp-0002",
+      "tag": "P-1201A",
+      "primPath": "/Plant/Area_12/Unit_1201/P_1201A",
+      "class": "Pump",
+      "area": "12"
+    },
+    {
+      "dbId": "eqp-0003",
+      "tag": "P-1201B",
+      "primPath": "/Plant/Area_12/Unit_1201/P_1201B",
+      "class": "Pump",
+      "area": "12"
+    },
+    {
+      "dbId": "eqp-0004",
+      "tag": "E-1201",
+      "primPath": "/Plant/Area_12/Unit_1201/E_1201",
+      "class": "HeatExchanger",
+      "area": "12"
+    },
+    {
+      "dbId": "eqp-0005",
+      "tag": "PSV-1201",
+      "primPath": "/Plant/Area_12/Unit_1201/PSV_1201",
+      "class": "ReliefValve",
+      "area": "12"
+    },
+    {
+      "dbId": "lin-0044",
+      "tag": "1201-044-CS",
+      "primPath": "/Plant/Area_12/Unit_1201/_1201_044_CS",
+      "class": "Line",
+      "area": "12"
+    }
+  ],
+  "connections": []
+}

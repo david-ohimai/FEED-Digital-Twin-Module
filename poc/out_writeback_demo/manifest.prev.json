@@ -1,0 +1,34 @@
+{
+  "revision": "A",
+  "objects": [
+    {
+      "dbId": "eqp-8001",
+      "tag": "V-8001",
+      "primPath": "/Plant/Area_80/Unit_8001/V_8001",
+      "class": "PressureVessel",
+      "area": "80"
+    },
+    {
+      "dbId": "lin-8044",
+      "tag": "8001-044-CS",
+      "primPath": "/Plant/Area_80/Unit_8001/_8001_044_CS",
+      "class": "Line",
+      "area": "80"
+    },
+    {
+      "dbId": "eqp-8002",
+      "tag": "P-8001",
+      "primPath": "/Plant/Area_80/Unit_8002/P_8001",
+      "class": "Pump",
+      "area": "80"
+    },
+    {
+      "dbId": "eqp-8003",
+      "tag": "P-8002",
+      "primPath": "/Plant/Area_80/Unit_8002/P_8002",
+      "class": "Pump",
+      "area": "80"
+    }
+  ],
+  "connections": []
+}

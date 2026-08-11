@@ -1,0 +1,36 @@
+{
+  "project_out": "C:\\Users\\David\\research\\feed-digital-twin\\poc\\out_writeback_demo",
+  "issueCount": 1,
+  "issues": [
+    {
+      "issueId": "clash_00001",
+      "type": "clash",
+      "severity": "hard",
+      "dbIds": [
+        "eqp-8001",
+        "lin-8044"
+      ],
+      "tags": [
+        "V-8001",
+        "8001-044-CS"
+      ],
+      "primPaths": [
+        "/Plant/Area_80/Unit_8001/V_8001",
+        "/Plant/Area_80/Unit_8001/_8001_044_CS"
+      ],
+      "revision": "B",
+      "location": [
+        0.25,
+        0.0,
+        2.5
+      ],
+      "detail": {
+        "method": "OBB-SAT",
+        "penetration": 1.15,
+        "connected": false
+      }
+    }
+  ],
+  "aabbFalsePositivesRemoved": 0,
+  "connectionsSuppressed": 0
+}

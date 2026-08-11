@@ -1,0 +1,13 @@
+{
+  "events": [
+    {
+      "ts": "2026-06-17T12:14:31.282963+00:00",
+      "event": "rename",
+      "dbId": "eqp-0001",
+      "oldTag": "V-1201",
+      "newTag": "V-1201A",
+      "oldPath": "/Plant/Area_12/Unit_1201/V_1201",
+      "newPath": "/Plant/Area_12/Unit_1201/V_1201A"
+    }
+  ]
+}

@@ -1,0 +1,11 @@
+{
+  "_note": "Minimum surface-to-surface separation (m) by class pair. Keys are the two feed:class tokens sorted alphabetically and joined by '|'. 'default' applies to any pair not listed; set to null to only check explicitly listed pairs. Stand-in for client / API spacing standards (doc 04 §2).",
+  "default": null,
+  "pairs": {
+    "Pump|Pump": 1.0,
+    "PressureVessel|Pump": 1.5,
+    "PressureVessel|PressureVessel": 2.0,
+    "HeatExchanger|Pump": 1.0,
+    "Compressor|Compressor": 2.5
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "revision": "A",
+  "objects": [
+    {
+      "dbId": "eqp-1001",
+      "tag": "V-1001",
+      "primPath": "/Plant/Area_10/Unit_1001/V_1001",
+      "class": "PressureVessel",
+      "area": "10"
+    },
+    {
+      "dbId": "eqp-1002",
+      "tag": "P-1002",
+      "primPath": "/Plant/Area_10/Unit_1001/P_1002",
+      "class": "Pump",
+      "area": "10"
+    },
+    {
+      "dbId": "eqp-1003",
+      "tag": "E-1003",
+      "primPath": "/Plant/Area_10/Unit_1003/E_1003",
+      "class": "HeatExchanger",
+      "area": "10"
+    }
+  ],
+  "connections": []
+}

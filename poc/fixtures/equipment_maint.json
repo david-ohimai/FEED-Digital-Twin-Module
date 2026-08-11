@@ -1,0 +1,20 @@
+{
+  "project": "DEMO-FEED-MAINT",
+  "revision": "A",
+  "upAxis": "Z",
+  "metersPerUnit": 1.0,
+  "_note": "Maintainability: each exchanger has a tube-pull envelope (+x); the pump has a motor-removal envelope (+z). E-6001 pulls clear & is near a deck (OK). E-6002's pull volume hits V-6002 (obstructed). P-6003 is far from any deck (access).",
+  "objects": [
+    { "dbId": "wlk-601", "tag": "DECK-6", "class": "Walkway",       "area": "60", "unit": "6001", "center": [7.0, 2.2, 0.1],  "size": [18.0, 2.0, 0.2] },
+
+    { "dbId": "eqp-6001","tag": "E-6001", "class": "HeatExchanger", "area": "60", "unit": "6001", "center": [0.0, 0.0, 1.5],  "size": [3.0, 1.5, 1.5],
+      "maintEnvelope": { "offset": [3.5, 0.0, 0.0], "size": [3.0, 1.4, 1.4] } },
+
+    { "dbId": "eqp-6002","tag": "E-6002", "class": "HeatExchanger", "area": "60", "unit": "6001", "center": [10.0, 0.0, 1.5], "size": [3.0, 1.5, 1.5],
+      "maintEnvelope": { "offset": [3.5, 0.0, 0.0], "size": [3.0, 1.4, 1.4] } },
+    { "dbId": "eqp-6012","tag": "V-6002", "class": "PressureVessel","area": "60", "unit": "6001", "center": [13.5, 0.0, 1.5], "size": [2.0, 2.0, 5.0] },
+
+    { "dbId": "eqp-6003","tag": "P-6003", "class": "Pump",          "area": "60", "unit": "6003", "center": [25.0, 0.0, 0.5], "size": [1.5, 1.0, 1.0],
+      "maintEnvelope": { "offset": [0.0, 0.0, 1.2], "size": [1.5, 1.0, 1.2] } }
+  ]
+}

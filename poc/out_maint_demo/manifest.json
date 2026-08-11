@@ -1,0 +1,41 @@
+{
+  "revision": "A",
+  "objects": [
+    {
+      "dbId": "wlk-601",
+      "tag": "DECK-6",
+      "primPath": "/Plant/Area_60/Unit_6001/DECK_6",
+      "class": "Walkway",
+      "area": "60"
+    },
+    {
+      "dbId": "eqp-6001",
+      "tag": "E-6001",
+      "primPath": "/Plant/Area_60/Unit_6001/E_6001",
+      "class": "HeatExchanger",
+      "area": "60"
+    },
+    {
+      "dbId": "eqp-6002",
+      "tag": "E-6002",
+      "primPath": "/Plant/Area_60/Unit_6001/E_6002",
+      "class": "HeatExchanger",
+      "area": "60"
+    },
+    {
+      "dbId": "eqp-6012",
+      "tag": "V-6002",
+      "primPath": "/Plant/Area_60/Unit_6001/V_6002",
+      "class": "PressureVessel",
+      "area": "60"
+    },
+    {
+      "dbId": "eqp-6003",
+      "tag": "P-6003",
+      "primPath": "/Plant/Area_60/Unit_6003/P_6003",
+      "class": "Pump",
+      "area": "60"
+    }
+  ],
+  "connections": []
+}

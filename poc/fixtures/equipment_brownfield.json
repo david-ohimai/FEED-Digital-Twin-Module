@@ -1,0 +1,19 @@
+{
+  "project": "DEMO-FEED-BROWNFIELD",
+  "revision": "A",
+  "upAxis": "Z",
+  "metersPerUnit": 1.0,
+  "_note": "Brownfield tie-in verification + as-built clash. 'objects' = design model (exported to USD; each has status new/existing). 'asbuilt' = real-world structure used to synthesize the laser scan (NOT exported). See demo_brownfield.py.",
+  "objects": [
+    { "dbId": "eqp-7001", "tag": "V-7001",  "class": "PressureVessel", "status": "existing", "area": "70", "unit": "7001", "center": [0.0, 0.0, 2.5],  "size": [2.0, 2.0, 5.0] },
+    { "dbId": "eqp-7002", "tag": "P-7002",  "class": "Pump",           "status": "new",      "area": "70", "unit": "7001", "center": [10.0, 0.0, 0.5], "size": [1.5, 1.0, 1.0] },
+    { "dbId": "tie-7001", "tag": "TIE-7001","class": "TieIn",          "status": "new",      "area": "70", "unit": "7001", "center": [5.0, 0.0, 1.0],  "size": [0.2, 0.2, 0.2] },
+    { "dbId": "tie-7002", "tag": "TIE-7002","class": "TieIn",          "status": "new",      "area": "70", "unit": "7001", "center": [-8.0, 0.0, 1.0], "size": [0.2, 0.2, 0.2] }
+  ],
+  "_asbuilt_note": "AB-VESSEL coincides with existing V-7001 (no false positive). AB-PIPE is the real pipe near TIE-7001 but offset ~0.25 m (deviation). AB-STEEL is an un-modeled column sitting inside new pump P-7002 (clash). Nothing near TIE-7002 (missing).",
+  "asbuilt": [
+    { "tag": "AB-VESSEL", "center": [0.0, 0.0, 2.5],  "size": [2.0, 2.0, 5.0] },
+    { "tag": "AB-PIPE",   "center": [5.0, 0.4, 1.0],  "size": [2.0, 0.3, 0.3] },
+    { "tag": "AB-STEEL",  "center": [10.0, 0.0, 0.5], "size": [0.4, 0.4, 3.0] }
+  ]
+}

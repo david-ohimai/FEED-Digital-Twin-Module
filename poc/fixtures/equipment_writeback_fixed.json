@@ -1,0 +1,13 @@
+{
+  "project": "DEMO-FEED-WRITEBACK",
+  "revision": "B",
+  "upAxis": "Z",
+  "metersPerUnit": 1.0,
+  "_note": "Revision B: the spacing violation is FIXED (P-8002 moved to 2.0 m from P-8001). The clash is unchanged. Same dbIds as rev A. Used to show auto-resolution of the spacing issue while the accepted clash is preserved.",
+  "objects": [
+    { "dbId": "eqp-8001", "tag": "V-8001",     "class": "PressureVessel", "area": "80", "unit": "8001", "center": [0.0, 0.0, 2.5],  "size": [2.0, 2.0, 5.0] },
+    { "dbId": "lin-8044", "tag": "8001-044-CS","class": "Line",           "area": "80", "unit": "8001", "center": [1.0, 0.0, 2.5],  "size": [3.0, 0.3, 0.3] },
+    { "dbId": "eqp-8002", "tag": "P-8001",     "class": "Pump",           "area": "80", "unit": "8002", "center": [10.0, 0.0, 0.5], "size": [1.0, 0.8, 1.0] },
+    { "dbId": "eqp-8003", "tag": "P-8002",     "class": "Pump",           "area": "80", "unit": "8002", "center": [13.0, 0.0, 0.5], "size": [1.0, 0.8, 1.0] }
+  ]
+}

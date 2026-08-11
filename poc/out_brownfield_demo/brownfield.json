@@ -1,0 +1,64 @@
+{
+  "project_out": "C:\\Users\\David\\research\\feed-digital-twin\\poc\\out_brownfield_demo",
+  "issueCount": 3,
+  "issues": [
+    {
+      "issueId": "bf_00001",
+      "type": "brownfield",
+      "subtype": "tie_in_deviation",
+      "severity": "hard",
+      "dbIds": [
+        "tie-7001"
+      ],
+      "tags": [
+        "TIE-7001"
+      ],
+      "primPaths": [
+        "/Plant/Area_70/Unit_7001/TIE_7001"
+      ],
+      "detail": {
+        "deviation_m": 0.26,
+        "tolerance_m": 0.1
+      }
+    },
+    {
+      "issueId": "bf_00002",
+      "type": "brownfield",
+      "subtype": "tie_in_missing",
+      "severity": "hard",
+      "dbIds": [
+        "tie-7002"
+      ],
+      "tags": [
+        "TIE-7002"
+      ],
+      "primPaths": [
+        "/Plant/Area_70/Unit_7001/TIE_7002"
+      ],
+      "detail": {
+        "nearestScan_m": 7.0,
+        "searchRadius_m": 0.6
+      }
+    },
+    {
+      "issueId": "bf_00003",
+      "type": "brownfield",
+      "subtype": "asbuilt_clash",
+      "severity": "hard",
+      "dbIds": [
+        "eqp-7002"
+      ],
+      "tags": [
+        "P-7002"
+      ],
+      "primPaths": [
+        "/Plant/Area_70/Unit_7001/P_7002"
+      ],
+      "detail": {
+        "intrudingPoints": 94,
+        "meaning": "new design solid overlaps un-modeled as-built structure"
+      }
+    }
+  ],
+  "scanPoints": 1200
+}

@@ -1,0 +1,17 @@
+{
+  "project": "DEMO-FEED-CONSTR",
+  "revision": "A",
+  "upAxis": "Z",
+  "metersPerUnit": 1.0,
+  "_note": "Constructability / install sequence. Items are lowered in by crane (vertical swept column). V-1 is installed first (seq 1) directly ABOVE the spot where pump P-2 (seq 2) must later be lowered in — so P-2's lower-in path is blocked. E-3 (seq 3) is standalone (clear). The fix would be to install P-2 before V-1.",
+  "objects": [
+    { "dbId": "eqp-1001", "tag": "V-1001", "class": "PressureVessel", "area": "10", "unit": "1001", "center": [0.0, 0.0, 3.0], "size": [2.0, 2.0, 6.0],
+      "installSeq": 1, "installSweptVolume": { "offset": [0.0, 0.0, 7.0], "size": [2.0, 2.0, 14.0] } },
+
+    { "dbId": "eqp-1002", "tag": "P-1002", "class": "Pump",           "area": "10", "unit": "1001", "center": [0.0, 0.0, 0.5], "size": [1.0, 1.0, 1.0],
+      "installSeq": 2, "installSweptVolume": { "offset": [0.0, 0.0, 9.75], "size": [1.0, 1.0, 19.5] } },
+
+    { "dbId": "eqp-1003", "tag": "E-1003", "class": "HeatExchanger",  "area": "10", "unit": "1003", "center": [10.0, 0.0, 1.0], "size": [2.0, 2.0, 2.0],
+      "installSeq": 3, "installSweptVolume": { "offset": [0.0, 0.0, 9.0], "size": [2.0, 2.0, 18.0] } }
+  ]
+}

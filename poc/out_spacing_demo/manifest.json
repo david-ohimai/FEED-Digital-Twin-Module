@@ -1,0 +1,48 @@
+{
+  "revision": "A",
+  "objects": [
+    {
+      "dbId": "eqp-5001",
+      "tag": "P-5001",
+      "primPath": "/Plant/Area_50/Unit_5001/P_5001",
+      "class": "Pump",
+      "area": "50"
+    },
+    {
+      "dbId": "eqp-5002",
+      "tag": "P-5002",
+      "primPath": "/Plant/Area_50/Unit_5001/P_5002",
+      "class": "Pump",
+      "area": "50"
+    },
+    {
+      "dbId": "eqp-5010",
+      "tag": "V-5010",
+      "primPath": "/Plant/Area_50/Unit_5010/V_5010",
+      "class": "PressureVessel",
+      "area": "50"
+    },
+    {
+      "dbId": "eqp-5011",
+      "tag": "P-5011",
+      "primPath": "/Plant/Area_50/Unit_5010/P_5011",
+      "class": "Pump",
+      "area": "50"
+    },
+    {
+      "dbId": "eqp-5020",
+      "tag": "V-5020",
+      "primPath": "/Plant/Area_50/Unit_5020/V_5020",
+      "class": "PressureVessel",
+      "area": "50"
+    },
+    {
+      "dbId": "eqp-5021",
+      "tag": "V-5021",
+      "primPath": "/Plant/Area_50/Unit_5020/V_5021",
+      "class": "PressureVessel",
+      "area": "50"
+    }
+  ],
+  "connections": []
+}

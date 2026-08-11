@@ -1,0 +1,34 @@
+{
+  "revision": "A",
+  "objects": [
+    {
+      "dbId": "eqp-7001",
+      "tag": "V-7001",
+      "primPath": "/Plant/Area_70/Unit_7001/V_7001",
+      "class": "PressureVessel",
+      "area": "70"
+    },
+    {
+      "dbId": "eqp-7002",
+      "tag": "P-7002",
+      "primPath": "/Plant/Area_70/Unit_7001/P_7002",
+      "class": "Pump",
+      "area": "70"
+    },
+    {
+      "dbId": "tie-7001",
+      "tag": "TIE-7001",
+      "primPath": "/Plant/Area_70/Unit_7001/TIE_7001",
+      "class": "TieIn",
+      "area": "70"
+    },
+    {
+      "dbId": "tie-7002",
+      "tag": "TIE-7002",
+      "primPath": "/Plant/Area_70/Unit_7001/TIE_7002",
+      "class": "TieIn",
+      "area": "70"
+    }
+  ],
+  "connections": []
+}

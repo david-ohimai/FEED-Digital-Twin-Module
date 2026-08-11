@@ -1,0 +1,97 @@
+{
+  "revision": "A",
+  "objects": [
+    {
+      "dbId": "wlk-A",
+      "tag": "DECK-A",
+      "primPath": "/Plant/Area_40/Unit_A/DECK_A",
+      "class": "Walkway",
+      "area": "40"
+    },
+    {
+      "dbId": "exa-1",
+      "tag": "MUSTER-A1",
+      "primPath": "/Plant/Area_40/Unit_A/MUSTER_A1",
+      "class": "MusterPoint",
+      "area": "40"
+    },
+    {
+      "dbId": "exa-2",
+      "tag": "MUSTER-A2",
+      "primPath": "/Plant/Area_40/Unit_A/MUSTER_A2",
+      "class": "MusterPoint",
+      "area": "40"
+    },
+    {
+      "dbId": "man-A",
+      "tag": "OPS-A",
+      "primPath": "/Plant/Area_40/Unit_A/OPS_A",
+      "class": "ManningPoint",
+      "area": "40"
+    },
+    {
+      "dbId": "wlk-B",
+      "tag": "DECK-B",
+      "primPath": "/Plant/Area_40/Unit_B/DECK_B",
+      "class": "Walkway",
+      "area": "40"
+    },
+    {
+      "dbId": "exb-1",
+      "tag": "MUSTER-B",
+      "primPath": "/Plant/Area_40/Unit_B/MUSTER_B",
+      "class": "MusterPoint",
+      "area": "40"
+    },
+    {
+      "dbId": "man-B",
+      "tag": "OPS-B",
+      "primPath": "/Plant/Area_40/Unit_B/OPS_B",
+      "class": "ManningPoint",
+      "area": "40"
+    },
+    {
+      "dbId": "obs-B",
+      "tag": "E-4001",
+      "primPath": "/Plant/Area_40/Unit_B/E_4001",
+      "class": "HeatExchanger",
+      "area": "40"
+    },
+    {
+      "dbId": "wlk-C",
+      "tag": "DECK-C",
+      "primPath": "/Plant/Area_40/Unit_C/DECK_C",
+      "class": "Walkway",
+      "area": "40"
+    },
+    {
+      "dbId": "exc-1",
+      "tag": "MUSTER-C",
+      "primPath": "/Plant/Area_40/Unit_C/MUSTER_C",
+      "class": "MusterPoint",
+      "area": "40"
+    },
+    {
+      "dbId": "man-C",
+      "tag": "OPS-C",
+      "primPath": "/Plant/Area_40/Unit_C/OPS_C",
+      "class": "ManningPoint",
+      "area": "40"
+    },
+    {
+      "dbId": "wlk-D",
+      "tag": "DECK-D",
+      "primPath": "/Plant/Area_40/Unit_D/DECK_D",
+      "class": "Walkway",
+      "area": "40"
+    },
+    {
+      "dbId": "man-D",
+      "tag": "OPS-D",
+      "primPath": "/Plant/Area_40/Unit_D/OPS_D",
+      "class": "ManningPoint",
+      "area": "40"
+    }
+  ],
+  "connections": []
+}

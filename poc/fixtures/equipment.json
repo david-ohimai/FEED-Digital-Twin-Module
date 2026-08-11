@@ -1,0 +1,15 @@
+{
+  "project": "DEMO-FEED",
+  "revision": "A",
+  "upAxis": "Z",
+  "metersPerUnit": 1.0,
+  "_note": "Tiny Engineering-DB fixture (Step 6). 'dbId' is the immutable identity (survives tag renames); 'tag' is a mutable label. Boxes are parametric placeholders (doc 01 §5). Line 1201-044-CS deliberately clashes with vessel V-1201.",
+  "objects": [
+    { "dbId": "eqp-0001", "tag": "V-1201",     "class": "PressureVessel", "area": "12", "unit": "1201", "center": [0.0, 0.0, 2.5], "size": [2.0, 2.0, 5.0] },
+    { "dbId": "eqp-0002", "tag": "P-1201A",    "class": "Pump",           "area": "12", "unit": "1201", "center": [5.0, 0.0, 0.5], "size": [1.5, 0.8, 1.0] },
+    { "dbId": "eqp-0003", "tag": "P-1201B",    "class": "Pump",           "area": "12", "unit": "1201", "center": [5.0, 2.0, 0.5], "size": [1.5, 0.8, 1.0] },
+    { "dbId": "eqp-0004", "tag": "E-1201",     "class": "HeatExchanger",  "area": "12", "unit": "1201", "center": [-4.0, 0.0, 1.5], "size": [4.0, 1.5, 1.5] },
+    { "dbId": "eqp-0005", "tag": "PSV-1201",   "class": "ReliefValve",    "area": "12", "unit": "1201", "center": [0.0, 0.0, 5.6], "size": [0.4, 0.4, 0.6] },
+    { "dbId": "lin-0044", "tag": "1201-044-CS","class": "Line",           "area": "12", "unit": "1201", "center": [1.0, 0.0, 2.5], "size": [3.0, 0.3, 0.3] }
+  ]
+}

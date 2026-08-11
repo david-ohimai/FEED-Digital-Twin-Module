@@ -1,0 +1,102 @@
+{
+  "project_out": "C:\\Users\\David\\research\\feed-digital-twin\\poc\\out_escape_demo",
+  "issueCount": 5,
+  "issues": [
+    {
+      "issueId": "escape_00001",
+      "type": "escape_route",
+      "subtype": "corridor_width",
+      "severity": "hard",
+      "dbIds": [
+        "man-B"
+      ],
+      "tags": [
+        "OPS-B"
+      ],
+      "primPaths": [
+        "/Plant/Area_40/Unit_B/OPS_B"
+      ],
+      "detail": {
+        "viaExit": "MUSTER-B",
+        "minWidth_m": 0.5,
+        "required_m": 0.75
+      }
+    },
+    {
+      "issueId": "escape_00002",
+      "type": "escape_route",
+      "subtype": "single_egress",
+      "severity": "soft",
+      "dbIds": [
+        "man-B"
+      ],
+      "tags": [
+        "OPS-B"
+      ],
+      "primPaths": [
+        "/Plant/Area_40/Unit_B/OPS_B"
+      ],
+      "detail": {
+        "reachableExits": 1,
+        "required": 2
+      }
+    },
+    {
+      "issueId": "escape_00003",
+      "type": "escape_route",
+      "subtype": "travel_distance",
+      "severity": "hard",
+      "dbIds": [
+        "man-C"
+      ],
+      "tags": [
+        "OPS-C"
+      ],
+      "primPaths": [
+        "/Plant/Area_40/Unit_C/OPS_C"
+      ],
+      "detail": {
+        "nearestExit": "MUSTER-C",
+        "distance_m": 67.0,
+        "max_m": 45.0
+      }
+    },
+    {
+      "issueId": "escape_00004",
+      "type": "escape_route",
+      "subtype": "single_egress",
+      "severity": "soft",
+      "dbIds": [
+        "man-C"
+      ],
+      "tags": [
+        "OPS-C"
+      ],
+      "primPaths": [
+        "/Plant/Area_40/Unit_C/OPS_C"
+      ],
+      "detail": {
+        "reachableExits": 1,
+        "required": 2
+      }
+    },
+    {
+      "issueId": "escape_00005",
+      "type": "escape_route",
+      "subtype": "unreachable",
+      "severity": "hard",
+      "dbIds": [
+        "man-D"
+      ],
+      "tags": [
+        "OPS-D"
+      ],
+      "primPaths": [
+        "/Plant/Area_40/Unit_D/OPS_D"
+      ],
+      "detail": {
+        "reachableExits": 0
+      }
+    }
+  ]
+}

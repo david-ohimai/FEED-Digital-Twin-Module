@@ -1,0 +1,27 @@
+{
+  "project_out": "C:\\Users\\David\\research\\feed-digital-twin\\poc\\out_constr_demo",
+  "issueCount": 1,
+  "issues": [
+    {
+      "issueId": "constr_00001",
+      "type": "constructability",
+      "subtype": "install_path_blocked",
+      "severity": "hard",
+      "dbIds": [
+        "eqp-1002"
+      ],
+      "tags": [
+        "P-1002"
+      ],
+      "primPaths": [
+        "/Plant/Area_10/Unit_1001/P_1002"
+      ],
+      "detail": {
+        "installSeq": 2,
+        "blockedBy": [
+          "V-1001"
+        ]
+      }
+    }
+  ]
+}

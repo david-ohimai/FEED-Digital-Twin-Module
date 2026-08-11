@@ -1,0 +1,23 @@
+{
+  "project": "DEMO-FEED-PSV",
+  "revision": "A",
+  "upAxis": "Z",
+  "metersPerUnit": 1.0,
+  "_note": "Relief discharge routing. PSV-A vents up to safe location (clear). PSV-B vents horizontally at a manned platform. PSV-C vents at equipment. PSV-D vents at an air intake.",
+  "objects": [
+    { "dbId": "eqp-9100", "tag": "V-9100",  "class": "PressureVessel", "area": "91", "unit": "9100", "center": [0.0, 0.0, 3.0],  "size": [2.0, 2.0, 6.0] },
+    { "dbId": "psv-9100", "tag": "PSV-9100", "class": "ReliefValve",    "area": "91", "unit": "9100", "center": [0.0, 0.0, 6.3],  "size": [0.3, 0.3, 0.4], "dischargeDir": [0.0, 0.0, 1.0] },
+
+    { "dbId": "psv-9200", "tag": "PSV-9200", "class": "ReliefValve",    "area": "91", "unit": "9200", "center": [20.0, 0.0, 5.0], "size": [0.3, 0.3, 0.4], "dischargeDir": [1.0, 0.0, 0.0] },
+    { "dbId": "man-9200", "tag": "OPS-9200", "class": "ManningPoint",   "area": "91", "unit": "9200", "center": [26.0, 0.0, 5.0], "size": [0.6, 0.6, 1.8] },
+
+    { "dbId": "psv-9300", "tag": "PSV-9300", "class": "ReliefValve",    "area": "91", "unit": "9300", "center": [40.0, 0.0, 5.0], "size": [0.3, 0.3, 0.4], "dischargeDir": [1.0, 0.0, 0.0] },
+    { "dbId": "eqp-9300", "tag": "E-9300",  "class": "HeatExchanger",  "area": "91", "unit": "9300", "center": [46.0, 0.0, 5.0], "size": [2.0, 2.0, 2.0] },
+
+    { "dbId": "psv-9400", "tag": "PSV-9400", "class": "ReliefValve",    "area": "91", "unit": "9400", "center": [60.0, 0.0, 5.0], "size": [0.3, 0.3, 0.4], "dischargeDir": [1.0, 0.0, 0.0] },
+    { "dbId": "air-9400", "tag": "AI-9400",  "class": "AirIntake",      "area": "91", "unit": "9400", "center": [66.0, 0.0, 5.0], "size": [1.0, 1.0, 1.0] }
+  ],
+  "connections": [
+    ["psv-9100", "eqp-9100"]
+  ]
+}
